@@ -1,0 +1,19 @@
+# Core scientific Python stack
+numpy
+pandas
+matplotlib
+scikit-image
+tifffile
+
+# Cellpose inference (PyTorch backend)
+cellpose
+torch
+
+# StarDist inference and instance-level matching
+stardist
+csbdeep
+tensorflow
+
+# Jupyter environment
+jupyterlab
+ipykernel
